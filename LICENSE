@@ -1,0 +1,175 @@
+RUSTATOR SENSE — CUSTOM OPEN-SOURCE LICENSE ("Licença Rustator")
+
+Copyright © 2026 Diego Martins. Todos os direitos reservados.
+
+──────────────────────────────────────────────────────────────────────────
+
+ARTIGO 1 — DEFINIÇÕES
+
+1.1. "Software" refere-se ao projeto Rustator Sense, incluindo todo o
+     código-fonte, binários, documentação, configurações, adapters, módulos,
+     e quaisquer obras derivadas.
+
+1.2. "Autor" refere-se a Diego Martins, criador e detentor exclusivo dos
+     direitos autorais e da propriedade intelectual do Software.
+
+1.3. "Contribuidor" refere-se a qualquer pessoa física ou jurídica que
+     submeta modificações, correções, adapters, ou quaisquer alterações ao
+     Software.
+
+1.4. "Uso Comercial" refere-se a qualquer utilização do Software, total ou
+     parcial, direta ou indireta, com fins lucrativos ou em ambiente
+     empresarial, incluindo, sem limitação:
+     (a) instalação em máquinas, servidores ou equipamentos pertencentes a
+         uma empresa ou utilizados para fins comerciais;
+     (b) incorporação em produtos, serviços, plataformas ou soluções
+         oferecidos a terceiros;
+     (c) uso em infraestrutura de produção, desenvolvimento ou operações
+         comerciais;
+     (d) revenda, sublicenciamento, distribuição ou oferta do Software ou
+         de obras derivadas;
+     (e) uso por pessoa jurídica de qualquer natureza.
+
+1.5. "Uso Pessoal e Não-Comercial" refere-se à utilização do Software por
+     pessoa física em equipamento próprio, para fins de estudo, pesquisa
+     acadêmica, uso doméstico, ou desenvolvimento de projetos pessoais sem
+     finalidade lucrativa.
+
+──────────────────────────────────────────────────────────────────────────
+
+ARTIGO 2 — PROPRIEDADE INTELECTUAL
+
+2.1. A propriedade intelectual do Software, integral e exclusivamente,
+     pertence ao Autor (Diego Martins).
+
+2.2. Nenhuma disposição desta licença transfere, cede, ou concede qualquer
+     direito de propriedade intelectual sobre o Software a terceiros, seja
+     por qual meio for.
+
+2.3. O Autor retém todos os direitos morais e patrimoniais sobre o
+     Software, incluindo, mas não se limitando a, direitos de reprodução,
+     distribuição, modificação, comunicação pública, transformação, e
+     exploração comercial.
+
+──────────────────────────────────────────────────────────────────────────
+
+ARTIGO 3 — USO PESSOAL E NÃO-COMERCIAL
+
+3.1. O Autor concede ao licenciado uma licença mundial, não-exclusiva,
+     não-transferível, revogável, isenta de royalties, para:
+     (a) usar o Software para Uso Pessoal e Não-Comercial;
+     (b) estudar, modificar e criar obras derivadas do Software para uso
+         próprio e não-comercial;
+     (c) distribuir cópias não-modificadas do Software entre a comunidade
+         de código aberto, desde que acompanhadas desta licença.
+
+3.2. Qualquer distribuição de modificações ou obras derivadas deve:
+     (a) incluir atribuição ao Autor original;
+     (b) ser regida por esta mesma licença;
+     (c) não ser comercializada de forma alguma.
+
+──────────────────────────────────────────────────────────────────────────
+
+ARTIGO 4 — USO COMERCIAL E ROYALTIES
+
+4.1. O Uso Comercial do Software, em qualquer forma, é EXPRESSAMENTE
+     PROIBIDO sem o pagamento prévio de royalties ao Autor.
+
+4.2. Toda e qualquer empresa, pessoa jurídica, ou pessoa física que
+     utilize o Software para fins comerciais — indiferentemente da
+     quantidade de instalações, do número de contribuições que tenha feito
+     ao projeto, ou de quem realizou tais contribuições — DEVE pagar
+     royalties ao Autor conforme acordado previamente.
+
+4.3. O valor, a periodicidade e a forma de pagamento dos royalties devem
+     ser acordados diretamente com o Autor (Diego Martins) ANTES do início
+     do uso comercial.
+
+4.4. O não-pagamento de royalties devidos configura violação de direitos
+     autorais e sujeita o infrator às penalidades previstas em lei.
+
+──────────────────────────────────────────────────────────────────────────
+
+ARTIGO 5 — CONTRIBUIÇÕES
+
+5.1. Contribuições ao Software são bem-vindas e encorajadas.
+
+5.2. Ao submeter qualquer contribuição (código, documentação, adapters,
+     correções, etc.), o Contribuidor concorda irrevogavelmente que:
+     (a) a propriedade intelectual integral da contribuição é transferida
+         para o Autor (Diego Martins);
+     (b) a contribuição passa a ser regida integralmente por esta licença;
+     (c) nenhuma contribuição concede ao Contribuidor qualquer direito de
+         propriedade, co-autoria, ou participação nos royalties;
+     (d) o Contribuidor renuncia a qualquer reivindicação futura sobre o
+         Software, total ou parcialmente.
+
+5.3. O Contribuidor declara e garante que possui os direitos necessários
+     sobre a contribuição para realizar a transferência descrita neste
+     artigo.
+
+5.4. Esta cláusula de transferência de propriedade intelectual aplica-se
+     a todas as contribuições, passadas, presentes e futuras, e vale para
+     qualquer pessoa ou entidade que contribua, indiferentemente de
+     nacionalidade ou localidade.
+
+──────────────────────────────────────────────────────────────────────────
+
+ARTIGO 6 — RESTRIÇÕES
+
+6.1. É PROIBIDO, sob qualquer circunstância, sem autorização expressa do
+     Autor:
+     (a) reivindicar propriedade, autoria, ou co-autoria do Software;
+     (b) sublicenciar o Software a terceiros sem repassar os royalties
+         devidos ao Autor;
+     (c) remover ou alterar avisos de copyright, atribuições, ou esta
+         licença;
+     (d) registrar marcas, patentes, ou direitos de propriedade
+         industrial baseados no Software.
+
+──────────────────────────────────────────────────────────────────────────
+
+ARTIGO 7 — ISENÇÃO DE GARANTIAS
+
+7.1. O SOFTWARE É FORNECIDO "COMO ESTÁ", SEM NENHUM TIPO DE GARANTIA,
+     EXPRESSA OU IMPLÍCITA, INCLUINDO, MAS NÃO SE LIMITANDO A, GARANTIAS
+     DE COMERCIALIZAÇÃO, ADEQUAÇÃO A UM PROPÓSITO ESPECÍFICO E NÃO
+     VIOLAÇÃO DE DIREITOS.
+
+7.2. EM NENHUMA CIRCUNSTÂNCIA O AUTOR SERÁ RESPONSÁVEL POR QUAISQUER
+     DANOS, DIRETOS, INDIRETOS, INCIDENTAIS, ESPECIAIS, EXEMPLARES OU
+     CONSEQUENCIAIS (INCLUINDO, MAS NÃO SE LIMITANDO A, AQUISIÇÃO DE
+     BENS OU SERVIÇOS SUBSTITUTOS; PERDA DE USO, DADOS OU LUCROS; OU
+     INTERRUPÇÃO DE NEGÓCIOS) DECORRENTES DE QUALQUER FORMA DO USO DESTE
+     SOFTWARE, SEJA POR CONTRATO, RESPONSABILIDADE ESTRITA OU DELITO
+     (INCLUINDO NEGLIGÊNCIA OU OUTRO) DECORRENTE DE QUALQUER FORMA DO USO
+     DESTE SOFTWARE.
+
+──────────────────────────────────────────────────────────────────────────
+
+ARTIGO 8 — RESCISÃO
+
+8.1. Qualquer violação dos termos desta licença resulta na rescisão
+     automática e imediata dos direitos concedidos.
+
+8.2. Em caso de rescisão, o licenciado deve cessar imediatamente todo o
+     uso e distribuição do Software e destruir todas as cópias em sua
+     posse.
+
+──────────────────────────────────────────────────────────────────────────
+
+ARTIGO 9 — LEI APLICÁVEL
+
+9.1. Esta licença é regida pelas leis da República Federativa do Brasil.
+     Qualquer disputa será resolvida nos tribunais competentes do foro do
+     domicílio do Autor.
+
+──────────────────────────────────────────────────────────────────────────
+
+Para questões comerciais, acordos de royalties, ou esclarecimentos sobre
+esta licença, entre em contato com o Autor: Diego Martins.
+
+SOFTWARE LIVRE NÃO É SOFTWARE GRATUITO PARA EMPRESAS.
+CONTRIBUIR NÃO É CO-AUTORAR. A PROPRIEDADE É DO AUTOR.
+
+Copyright © 2026 Diego Martins. All rights reserved.
